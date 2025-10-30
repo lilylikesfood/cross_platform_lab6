@@ -9,7 +9,7 @@ import {
   Alert, 
 } from 'react-native'; 
 import {useSelector, useDispatch} from 'react-redux'; 
-import Icon from 'react-native-vector-icons/MaterialIcons'; 
+import Icon from "@react-native-vector-icons/material-icons"; 
 import {addTodo, toggleTodo, deleteTodo, setFilter} from '../store/todosSlice'; 
  
 const TodoListScreen = () => { 

@@ -1,8 +1,9 @@
 import React from 'react'; 
 import {Provider} from 'react-redux'; 
-import {SafeAreaView, StatusBar} from 'react-native'; 
+import {StatusBar} from 'react-native'; 
 import {store} from './src/store'; 
 import TodoListScreen from './src/screens/TodoListScreen'; 
+import {SafeAreaView} from 'react-native-safe-area-context';
  
 const App = () => { 
   return ( 
